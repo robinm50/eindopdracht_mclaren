@@ -135,7 +135,7 @@ article a{
 
 .colored{
     display:flex;
-    color:#9E6100;
+    color:#FFAB27;
 }
 
 h1{
@@ -346,4 +346,5 @@ button{
 @keyframes movetext {
   from {top: -100px;}
   to{top:0px;}
+
 }
