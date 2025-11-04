@@ -1,0 +1,349 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin:0;
+    padding:0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.center-container{
+    max-width: 1000px;
+    margin:0 auto;
+}
+
+h1, h2 ,h3{
+    font-family: "Pirata One", system-ui;
+    font-weight: 400;
+}
+ 
+nav {
+    display:flex;
+    justify-content:space-between;
+    background-color: black;
+    align-items: center;
+}
+
+nav a{
+   padding:20px;
+   border-radius: 5px;
+   text-decoration: none;
+   color:white;
+   transition:background-color 0.3s;
+}
+
+.right-column a:hover{
+    background-color: #949494;    
+}
+
+nav img{
+    width:130px;
+    display:block;
+}
+
+
+.sticky-nav{
+    position: sticky;
+    top :0;
+}
+
+.text{
+    position: relative;
+ animation: movetext 3s;
+}
+
+header{
+    background-image:url("../images/mclaren-background2.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 600px;
+    width:100%;
+    text-align: center;
+    color:white;
+}
+
+header a{
+    background-color: white;
+    color:black;
+    text-decoration: none;
+    border-radius: 10px;
+    padding:10px;
+    margin:20px;
+    transition: background-color 0.3s , border 0.3s; 
+}
+
+header a:hover{
+    background-color: #FFAB27;
+    border:none;
+}
+
+.products{
+    display:flex;
+    gap:20px;
+}
+
+.product-text{
+    flex:1;
+    display:flex;
+    flex-direction: column;
+    padding:0 20px 10px 20px;
+}
+
+.product-text p{
+    flex:1;
+    hyphens: auto;
+}
+
+article{
+    border:2px solid black;
+    border-radius: 20px;
+    flex:1;
+    overflow: hidden;
+    display:flex;
+    flex-direction: column;
+}
+
+article h3{
+    font-size: 1.5rem;
+}
+
+article img{
+    height: 450px;
+    object-fit: cover; 
+}
+
+article a{
+    text-decoration: none;
+    color: black;
+    background-color: #FFAB27;
+    padding: 10px 0;
+    text-align: center;
+    width: 30%;
+    border-radius: 10px;
+    margin:10px 0;
+}
+
+.stars{
+    display:flex;
+   
+}
+
+.colored{
+    display:flex;
+    color:#9E6100;
+}
+
+h1{
+    text-align: center;
+    margin:0;
+    
+}
+
+.quote{
+    background-color: #FFAB27;
+    margin:20px 0;
+    padding:20px;
+}
+
+blockquote{
+    font-size:2.5rem;
+}
+
+.subheading{
+    display:flex;
+    margin:20px 0;
+}
+
+.subheading .right-column{
+    flex:1;
+}
+
+.subheading .left-column{
+    flex:1;
+    padding:20px;
+}
+
+.subheading img{
+    width:100%;
+}
+
+.logos img{
+    width:40px;  
+}
+
+.logos{
+    padding:10px 10px 10px 0;
+}
+
+.mclaren img{
+    width:150px;
+}
+
+footer{
+    background-color: black;
+    color:white;
+}
+
+footer .center-container{
+    display:flex;
+    justify-content: space-between;
+}
+
+footer .left-container{
+    display:flex;
+    flex-direction: column;
+}
+
+footer .right-container{
+    display:flex;
+    align-items: end;
+    gap:20px;
+    padding:20px 0
+}
+
+footer a{
+    color:white;
+    text-decoration: none;
+}
+
+form h2{
+    text-align: center;
+}
+
+.flex{
+    display:flex;
+    gap: 20px;
+}
+
+.formfield{
+    display:flex;
+    flex-direction: column;
+    padding: 20px 0;
+}
+
+.formfield-textarea{
+    display:flex;
+    flex-direction:column ;
+}
+
+textarea{
+    height:100px;
+}
+
+form .left-column{
+    display:flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+form .right-column{
+    display: flex;
+    flex-direction: column;
+    width:50%
+}
+
+.radios-container{
+    display:flex;
+    gap:20px;
+}
+
+label{
+    padding:5px 0;
+}
+
+input{
+    padding:5px;
+}
+
+select{
+    padding:5px;
+}
+
+button{
+    background-color: #FFAB27;
+    border:none;
+    border-radius: 5px;
+    justify-content: center;
+    margin:10px 0;
+    padding:10px;
+    width:100%;
+
+    
+}
+
+.contact{
+    text-align: center;
+    padding:20px;
+    background-color: #FFAB27;
+}
+
+@media (max-width: 640px){
+    .center-container{
+        padding:10px;
+    }
+    nav{
+        display:flex;
+        flex-direction: column;
+    }
+
+    nav a{
+        padding:5px;
+    }
+
+    nav .right-column{
+        display:flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #products{
+        text-align: center;
+    }
+
+    .products{
+        display:flex;
+        flex-direction: column;
+    }
+
+    .subheading{
+        display:flex;
+        flex-direction: column;
+    }
+    footer{
+        text-align: center;
+    }
+    footer .center-container{
+        display:flex;
+        flex-direction: column;
+    }
+    
+    footer .right-container{
+        display:flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .sticky-nav{
+        position:static;
+        top:auto;
+    }
+    .flex{
+        display:flex;
+        flex-direction: column;
+    }
+    form .left-column{
+        width: 100%;
+    }
+    form .right-column{
+        width: 100%;
+    }
+}
+
+@keyframes movetext {
+  from {top: -100px;}
+  to{top:0px;}
+}
